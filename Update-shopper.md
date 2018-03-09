@@ -17,7 +17,7 @@ $shopperInfo = $shopper->getShopperInfo();
 $shopperInfo->setShopperContactInfo(
     'Alexander'.rand(0, 10),
     'Chertovsky',
-    'kygechukzp@gmail.com',
+    'notmyemail@gmail.com',
     'Nowhere Street',
     'Silent hill',
     21512,
