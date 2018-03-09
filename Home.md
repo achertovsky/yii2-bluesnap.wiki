@@ -1,1 +1,3 @@
-Welcome to the yii2-bluesnap wiki!
+Welcome!
+
+Contains examples of usage.
