@@ -8,10 +8,11 @@ public function actionBluesnapShopperCreate($userId)
          */
         $shopper->user_id = $userId;
         $shopperInfo = new ShopperInfo();
+        $shopperInfo->seller_shopper_id = $userId;
         $shopperInfo->setShopperContactInfo(
             'Alexander',
             'Chertovsky',
-            'notmyemail@gmail.com',
+            'kygechukzp@gmail.com',
             'Nowhere Street',
             'Silent hill',
             21512,
