@@ -1,5 +1,5 @@
 ```
-public function actionBluesnapShopperGet($shopperId, $userId = null)
+    public function actionBluesnapShopperGet($shopperId, $userId = null)
     {
         /* @var $shopper Shopper */
         $shopper = Yii::$app->bluesnap->shopperModel;
