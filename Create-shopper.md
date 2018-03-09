@@ -9,7 +9,7 @@ $shopperInfo = new ShopperInfo();
 $shopperInfo->setShopperContactInfo(
     'Alexander',
     'Chertovsky',
-    'kygechukzp@gmail.com',
+    'notmyemail@gmail.com',
     'Nowhere Street',
     'Silent hill',
     21512,
