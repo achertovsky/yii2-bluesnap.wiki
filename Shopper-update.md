@@ -18,9 +18,9 @@ $shopperInfo->setShopperContactInfo(
     'Alexander'.rand(0, 10),
     'Chertovsky',
     'notmyemail@gmail.com',
-    'Nowhere Street',
-    'Silent hill',
-    21512,
+    '138 Market St',
+    'San Francisco',
+    75654,
     'US',
     '8-800-555-35-35',
     'CA'
