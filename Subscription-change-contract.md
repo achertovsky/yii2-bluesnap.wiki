@@ -1,3 +1,4 @@
+```
 $order = Yii::$app->bluesnap->getOrderModel(
     [
         'and',
@@ -8,3 +9,4 @@ $order = Yii::$app->bluesnap->getOrderModel(
     true
 );
 return $order->changeContract($skuId);
+```
