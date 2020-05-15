@@ -1,5 +1,7 @@
 Manual is not full, but at least something.
+
 In case of demand i can create server handler for embedded checkout and complete this manual.
+
 DOCS:
 https://developers.bluesnap.com/v8976-Tools/docs/embedded-checkout
 
