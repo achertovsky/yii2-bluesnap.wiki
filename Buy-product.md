@@ -19,6 +19,6 @@ $sku = reset($skus);
 //mandatory part
 $cart = Yii::$app->bluesnap->cart;
 $cart->addSku($sku->sku_id, 1);
-$link = $cart->processOrder($shopperId);
+$link = $cart->proceedToBuyNow($shopperId);
 //use link for redirecting user to checkout page
 ```
